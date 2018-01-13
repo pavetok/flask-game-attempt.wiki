@@ -1,1 +1,1 @@
-Welcome to the flask-game-attempt wiki!
+Welcome to the flask-game-attempt wiki! Hello!
